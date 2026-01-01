@@ -72,26 +72,7 @@ The secure implementation (secure_advisor.py) includes:
 
 ✅ Read-only advisory output (no transactions)
 
-This demonstrates how LLMs can be safely used in decision-support systems.
 
-📁 Project Structure
-secure-asset-advisor/
-│
-├── README.md                     # Main documentation
-├── README_secure.md              # Secure version details
-├── requirements.txt
-│
-├── Secure_Asset_Advisor.ipynb    # Executed Jupyter notebook
-│
-├── asset_advisor_crewai.py       # Normal (non-secure) version
-├── secure_advisor.py             # Secure version with guardrails
-│
-├── results/
-│   ├── output_normal.md          # Output from normal version
-│   └── output_secure.md          # Output from secure version
-│
-├── .gitignore
-└── LICENSE (optional)
 
 ⚙️ Requirements
 
